@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>É Música no Trem</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      padding-top: 60px;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #4caf50;
+      color: white;
+      padding: 40px 20px 20px 20px;
+      text-align: center;
+      border-radius: 0 0 8px 8px;
+    }
+    nav {
+      background-color: #333;
+      width: 100%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+    }
+    nav li {
+      margin: 0;
+    }
+    nav a {
+      display: block;
+      padding: 15px 20px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    nav a:hover,
+    nav a:focus {
+      background-color: #575757;
+    }
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    section {
+      margin-bottom: 40px;
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #4caf50;
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style: disc inside;
+    }
+    #galeria img {
+      width: 100%;
+      max-width: 280px;
+      margin: 10px 10px 0 0;
+      border-radius: 8px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+    #galeria img:hover {
+      transform: scale(1.05);
+    }
+    form {
+      max-width: 400px;
+      margin-top: 10px;
+    }
+    label {
+      font-weight: bold;
+      margin-bottom: 5px;
+      display: block;
+    }
+    input[type="text"], input[type="email"], textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+      resize: vertical;
+    }
+    button.button {
+      background-color: #4caf50;
+      border: none;
+      color: white;
+      padding: 12px 25px;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+    button.button:hover {
+      background-color: #45a049;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      font-size: 0.9em;
+      margin-top: 20px;
+      border-radius: 0 0 8px 8px;
+    }
+    @media (max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+      #galeria img {
+        max-width: 90%;
+        margin: 10px auto;
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#agenda">Agenda</a></li>
+      <li><a href="#galeria">Galeria</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+  <header>
+    <h1>É Música no Trem</h1>
+    <p>Transformando o transporte público em palco de arte e cultura</p>
+  </header>
+  <main>
+    <section id="sobre">
+      <h2>Quem Somos</h2>
+      <p>
+        O "É Música no Trem" é um coletivo de artistas que leva música pop de qualidade para trens da cidade, promovendo inclusão social e valorização dos espaços urbanos.
+      </p>
+      <p>
+        Nossa missão é democratizar o acesso à cultura, aproximando pessoas e transformando a viagem em uma experiência artística.
+      </p>
+    </section>
+    <section id="video">
+      <h2>Veja Nossa Apresentação</h2>
+      <p>Clique na imagem abaixo para assistir ao nosso vídeo no YouTube Shorts:</p>
+      <a href="https://www.youtube.com/shorts/DsDdVV84aNY" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/DsDdVV84aNY/hqdefault.jpg" alt="Vídeo É Música no Trem" style="max-width:100%; border-radius:8px; cursor:pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.15);" />
+      </a>
+    </section>
+    <section id="agenda">
+      <h2>Próximas Apresentações</h2>
+      <ul>
+        <li>10/07/2024 - Linha Verde - Estação Central - 18h às 19h</li>
+        <li>15/07/2024 - Linha Azul - Estação Norte - 17h às 18h</li>
+        <li>22/07/2024 - Linha Vermelha - Estação Sul - 19h às 20h</li>
+      </ul>
+      <p>Venha curtir ao vivo!</p>
+    </section>
+    <section id="galeria">
+      <h2>Galeria de Fotos</h2>
+      <img src="https://via.placeholder.com/280x180?text=Foto+1" alt="Apresentação no trem 1" />
+      <img src="https://via.placeholder.com/280x180?text=Foto+2" alt="Apresentação no trem 2" />
+      <img src="https://via.placeholder.com/280x180?text=Foto+3" alt="Apresentação no trem 3" />
+    </section>
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Entre em contato conosco para saber mais ou apoiar o projeto.</p>
+      <form action="mailto:contato@emusicanotrem.com.br" method="post" enctype="text/plain" >
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required />
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required />
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+        <button type="submit" class="button">Enviar</button>
+      </form>
+      <p style="margin-top: 20px;">
+        Siga-nos nas redes sociais:<br/>
+        <a href="#" target="_blank">Facebook</a> | <a href="#" target="_blank">Instagram</a> | <a href="#" target="_blank">Twitter</a>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2024 É Música no Trem — Projeto de Extensão | Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
